@@ -78,7 +78,7 @@ const Services = ({data}: {data: ServicesData}) => {
               {service.title}
             </h3>
 
-            <p className="text-[#FFE8CC]/70 leading-relaxed flex-grow lowercase">
+            <p className="text-[#FFE8CC]/70 leading-relaxed flex-grow">
               {service.text}
             </p>
 
